@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-groq
+chromadb
+sentence-transformers
+pypdf
+numexpr
+rank_bm25
